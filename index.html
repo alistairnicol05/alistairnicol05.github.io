@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alistair Nicol | Mechanical Engineering Portfolio</title>
+<meta name="description" content="Projects by Alistair Nicol, mechanical engineering student at McGill University: flow sensors, gearboxes, machined molds, lab fixtures and combustion models.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2318211f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3EAN%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#18211f;--soft:#56625f;--line:#d8dedc;--plate:#f1f4f3;--accent:#0f6b64;--red:#b3261e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.6 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:9}
+header.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:20px}
+.bar a{color:var(--ink);text-decoration:none}.bar a:hover{color:var(--accent)}
+.bar strong{white-space:nowrap}
+nav{display:flex;gap:22px;font-size:15px}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:64px}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.2;letter-spacing:-.01em;margin:0 0 8px}
+h3{font-size:17px;margin:24px 0 6px}
+p{margin:0 0 14px}
+.hero p{font-size:19px;color:var(--soft);max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px}
+section.index{background:var(--plate);padding:48px 0 56px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:24px}
+.card{background:#fff;color:var(--ink);text-decoration:none;border:1px solid var(--line);display:flex;flex-direction:column}
+.card:hover{border-color:var(--accent)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card img.fit{object-fit:contain;padding:10px;background:#fff}
+.card div{padding:14px 16px 18px}
+.card b{display:block;line-height:1.35}
+.card span{color:var(--soft);font-size:15px}
+article{padding:72px 0;border-bottom:1px solid var(--line)}
+.meta{color:var(--soft);margin-bottom:28px}
+.body{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;margin-top:28px}
+.body h3:first-child{margin-top:0}
+ul{padding-left:20px;margin:0 0 14px}li{margin-bottom:7px}
+.result{border-top:3px solid var(--accent);background:var(--plate);padding:18px 20px;align-self:start}
+.result h3{margin-top:0}.result :last-child{margin-bottom:0}
+figure{margin:0}
+figcaption{font-size:14.5px;color:var(--soft);margin-top:8px}
+.shots{display:grid;gap:20px;align-items:start}
+.two{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.lead{grid-template-columns:1.5fr 1fr}
+.shots .crop{width:100%;aspect-ratio:4/3;object-fit:cover}
+.lead figure+figure .crop{aspect-ratio:8/9}
+.three .crop{aspect-ratio:1}.three figure:first-child .crop{object-position:bottom}
+.shots .plot{aspect-ratio:1.24;object-fit:contain;width:100%;border:1px solid var(--line);background:#fff}
+.shots .cad{width:100%;aspect-ratio:4/3;object-fit:contain;background:#c4c8d3}
+.shots+.shots{margin-top:20px}
+.wide{margin-top:28px}.wide img{width:100%;border:1px solid var(--line)}
+.shots .fc{aspect-ratio:auto}
+.mock{display:block;aspect-ratio:3/2;padding:16px 18px;background:#fff;border-bottom:1px solid var(--line);overflow:hidden;line-height:1.4}
+.card .mock{color:var(--ink);font-size:13.5px}.mock i{display:block;font-style:normal;color:var(--soft);margin-bottom:8px}.mock em{font-style:normal;color:var(--accent)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line)}
+.steps li{margin:0;padding:16px;border-left:1px solid var(--line);font-size:15px;line-height:1.4;color:var(--soft)}.steps li:first-child{border-left:0}.steps b{display:block;color:var(--ink);font-size:17px}
+.job ul{margin:4px 0 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:16px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}
+.more{padding:72px 0}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;margin-top:32px}
+.mini h3{font-size:20px;margin:16px 0 2px}.mini .meta{margin-bottom:10px;font-size:15.5px}
+.exp{background:var(--plate);padding:64px 0}
+.job{display:grid;grid-template-columns:210px 1fr;gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--soft)}.job h3{margin:0 0 4px;font-size:18px}.job p{margin:0}
+footer{padding:56px 0 72px}
+@media(max-width:820px){
+ .lead figure+figure .crop{aspect-ratio:4/3}
+ body{font-size:16.5px}
+ .hero,.body,.two,.three,.lead,.mini{grid-template-columns:1fr}
+ .hero{gap:28px;padding-top:36px;padding-bottom:44px}
+ .cards{grid-template-columns:1fr 1fr;gap:14px}
+ .steps{grid-template-columns:1fr}.steps li{border-left:0;border-top:1px solid var(--line);padding:12px 16px}.steps li:first-child{border-top:0}
+ .job{grid-template-columns:1fr}
+ article,.more{padding:52px 0}
+ .body{gap:24px}
+}
+@media(max-width:520px){.wrap{padding:0 18px}.cards{grid-template-columns:1fr}nav{gap:14px;font-size:14.5px}.bar .long{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header.bar{position:static}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="bar"><div class="wrap"><a href="#top"><strong>Alistair Nicol</strong></a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#more" class="long">Lab work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Things I've made, and what they taught me.</h1>
+    <p>I'm Alistair Nicol, a mechanical engineering student at McGill University in Montréal, graduating in December 2027. So far I've made 3D-printed sensors, a machined mold, lab electronics, combustion models and a RAG model.</p>
+    <div class="links"><a href="mailto:alistairnicol05@gmail.com">alistairnicol05@gmail.com</a><a href="https://linkedin.com/in/alistair-nicol-3927862b7">LinkedIn</a><a href="https://github.com/alistairnicol05">GitHub</a></div>
+  </div>
+  <img src="images/cover.jpg" width="1207" height="684" alt="CAD render of the gear train from the two-stage spur gearbox">
+</div>
+
+<section class="index" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="cards">
+    <a class="card" href="#whistle"><img src="images/whistle-prototypes.jpg" alt=""><div><b>Vortex whistle flow sensor</b><span>Capstone for Google Research</span></div></a>
+    <a class="card" href="#jig"><img class="fit" style="background:#e8e8e8" src="images/jig-exploded.jpg" alt=""><div><b>Wind tunnel test jig</b><span>Swappable 3D-printed inserts</span></div></a>
+    <a class="card" href="#gait"><img src="images/clear-fixture.jpg" alt=""><div><b>Gait lab fixtures and circuit</b><span>Biomechanics internship, Chicago</span></div></a>
+    <a class="card" href="#gearbox"><img class="fit" style="background:#c4c8d3" src="images/gearbox-cad.jpg" alt=""><div><b>Two-stage spur gearbox</b><span>28 kW, team lead</span></div></a>
+    <a class="card" href="#mold"><img src="images/mold-sideaction.jpg" alt=""><div><b>Injection mold with side action</b><span>CNC milled and turned</span></div></a>
+    <a class="card" href="#combustion"><img class="fit" src="images/combustion-ignition.jpg" alt=""><div><b>Gas turbine ignition and flames</b><span>Python and Cantera</span></div></a>
+    <a class="card" href="#rag"><span class="mock" aria-hidden="true"><i>How does a vortex whistle's pitch change as the air speeds up?</i>The frequency increases linearly with the flow rate. <em>[S1][S3][S5]</em></span><div><b>RAG model for research papers</b><span>Cited answers from 18 papers</span></div></a>
+    <a class="card" href="#weather"><img class="fit" src="images/forecast-error.jpg" alt=""><div><b>Montréal temperature forecast</b><span>1 to 48 hours ahead</span></div></a>
+  </div>
+</div></section>
+
+<div class="wrap">
+<article id="whistle">
+  <h2>Vortex whistle flow sensor</h2>
+  <p class="meta">Capstone, McGill University. Client: Google Research. September 2026 to now, team of four.</p>
+  <div class="shots lead">
+    <figure><img class="crop" src="images/whistle-prototypes.jpg" alt="Row of six white 3D-printed vortex whistles of increasing size"><figcaption>Printed whistles with different outlet diameters and lengths</figcaption></figure>
+    <figure><img class="crop" src="images/jig-insert.jpg" alt="Black 3D-printed block with a whistle passage through it"><figcaption>Printed insert with a whistle passage inside</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>The problem</h3><p>Geothermal wells bring up hot brine to generate electricity, in this case for data centers. If a fracture closes or a leak opens deep underground, the flow shifts between zones, and the operator needs to know where. Heat, pressure and corrosive brine rule out electronics down there.</p>
+    <p>We're designing a whistle with no power and no moving parts. Brine swirls through a small cavity and makes a tone, and the pitch rises with the flowrate. Listening to the pitch over several days shows when the flow drifts from normal.</p>
+    <h3>What I did</h3><ul><li>Co-developed more than 20 prototypes in CAD and 3D printing, varying dimensions, cavity shape and material (PLA and resin).</li><li>Used theoretical frequency and flow models in Python to compare three concepts before testing.</li><li>Co-designed the <a href="#jig">wind tunnel jig</a> that will test every shape in the same airflow.</li><li>Turned the client&#39;s requirements into design specifications, and report progress to Google Research engineers.</li></ul>
+    <h3>A problem we solved</h3><p>Print supports left inside the cavity disrupted the vortex. Using one internal support branch and printing the whistle upside down fixed it.</p></div>
+    <div class="result"><h3>Results so far</h3><p>We scored three concepts against six weighted criteria. The vortex whistle came first because it's the only one whose pitch follows the flow in a straight line.</p>
+    <div class="scroll"><table><tr><th>Concept</th><th>Score out of 5</th></tr><tr><td>Vortex whistle</td><td>3.95</td></tr><tr><td>Howler whistle</td><td>2.69</td></tr><tr><td>Quarter-wave flute</td><td>2.68</td></tr></table></div>
+    <p style="margin-top:14px">The model predicts a tone rising from 29 to 287 Hz across the well's flow range for a 3 mm throat. It relies on assumed constants, so testing comes next, first in air and then in water.</p></div>
+  </div>
+  <figure class="wide"><img src="images/whistle-model.jpg" alt="Three plots of predicted frequency against flow rate for three sensor concepts"><figcaption>Predicted frequency against flowrate. Only the vortex whistle, on the left, tracks the flow</figcaption></figure>
+</article>
+
+<article id="jig">
+  <h2>Wind tunnel test jig</h2>
+  <p class="meta">Part of the vortex whistle capstone. Fall 2026, co-designed with the team.</p>
+  <div class="shots two">
+    <figure><img class="cad" style="background:#e8e8e8" src="images/jig-exploded.jpg" alt="Exploded CAD of a two-piece window with a red insert"><figcaption>Two-piece window with a swappable insert, in red</figcaption></figure>
+    <figure><img class="crop" src="images/jig-tunnel.jpg" alt="Working section of a university wind tunnel with a clear window"><figcaption>The tunnel's working section, with its original window</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>The problem</h3><p>The whistle&#39;s final shape will be set by experiment, so we need to compare many shapes in identical airflow, quickly, and without modifying the department's wind tunnel.</p>
+    <h3>How it works</h3><ul>
+      <li>A printed window replaces the original and mounts on the same six knob screws.</li>
+      <li>Every whistle is printed in the same insert shape and held by four screws, so shapes swap without removing the window.</li>
+      <li>The window is longer than the printer can build (350 mm against 325 mm), so it prints as two pieces with a lap joint.</li>
+      <li>Closed screw holes would have left only 2.6 mm of plastic at the edge, so they became open notches.</li>
+      <li>The insert sits flush with the wall within 0.2 mm, with a microphone port beside it.</li></ul></div>
+    <div class="result"><h3>Result</h3><p>Designed, drawn and costed at about 4.44 CAD of PLA for the window and a blank insert. The estimated budget for the required test items is about 104 CAD.</p></div>
+  </div>
+</article>
+
+<article id="gait">
+  <h2>Gait lab fixtures and feedback circuit</h2>
+  <p class="meta">Biomechanical engineering intern, Center for Lower Extremity Ambulatory Research, Chicago. May to August 2025.</p>
+  <figure><img src="images/clear-fixture.jpg" width="1400" height="802" alt="Cream 3D-printed fixture holding a black electronic unit"><figcaption>Snap-fit clips hold the unit, the round holes let the electrodes through, and the end slots take the leg straps</figcaption></figure>
+  <div class="body">
+    <div><h3>The problem</h3><p>The lab studies how people walk, including amputees and older adults at risk of falling. Its experiments needed electrodes that kept steady contact with a moving leg, and electrical feedback triggered by how hard the foot pressed down.</p>
+    <h3>What I did</h3><ul><li><b>Fixtures:</b> designed them in CAD and 3D-printed them, with snap-fit clips, electrode openings and strap slots.</li><li><b>Circuit:</b> designed and integrated the electronics linking pressure-sensing insoles to a stimulation device.</li><li><b>Machining drawings:</b> refined the geometry and tolerances of a custom torque-measurement arm, and documented it for machining.</li><li><b>Data:</b> processed 3D motion-capture and force-plate data in Qualisys to evaluate stability and fatigue in amputee participants.</li><li><b>Research:</b> reviewed the literature on hallux valgus and fall risk to inform the test protocols.</li></ul></div>
+    <div class="result"><h3>Result</h3><p>The circuit delivered feedback automatically whenever foot pressure passed a set threshold, during real gait experiments.</p><p>The fixtures kept electrode contact consistent, and the work contributed to a planned publication. I worked with engineers, clinicians and researchers throughout.</p></div>
+  </div>
+</article>
+
+<article id="gearbox">
+  <h2>Two-stage spur gearbox</h2>
+  <p class="meta">Machine Element Design, McGill. Winter 2026. I led the team of five.</p>
+  <div class="shots two">
+    <figure><img class="cad" src="images/gearbox-cad.jpg" alt="Transparent CAD view of the gearbox showing the gears inside"><figcaption>Gear train inside the split aluminum casing</figcaption></figure>
+    <figure><img class="cad" src="images/gearbox-casing.jpg" alt="CAD view of the closed gearbox casing"><figcaption>Closed casing</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>The brief</h3><p>Design a compact gearbox for construction equipment that takes a 28 kW motor from 1700 rpm down to 300 rpm, with full analysis and drawings.</p>
+    <h3>Key decisions</h3><ul><li><b>Two stages:</b> one stage would have needed a gear with about 97 teeth, making the box far bulkier. Three stages would have added losses and parts.</li><li><b>Longer teeth on the pinions:</b> a 25% longer addendum avoids undercutting, which weakens small gears.</li><li><b>Keys that fail first:</b> the keys are softer steel than the shafts, and the input key has the lowest margin. In an overload, a cheap key breaks instead of a shaft.</li><li><b>Materials:</b> carburized 8620 steel gears for wear, 4340 steel shafts for fatigue strength, and an aluminum casing to save weight and shed heat.</li></ul>
+    <h3>How we checked it</h3><p>AGMA analysis for gear bending and surface contact, then static and fatigue analysis at every shoulder, keyway and bearing seat on all three shafts. We selected bearings by expected life and delivered a SolidWorks model with full engineering drawings.</p></div>
+    <div class="result"><h3>Results</h3><div class="scroll"><table><tr><td>Overall ratio</td><td>5.67:1</td></tr><tr><td>Lowest gear safety factor, bending</td><td>2.9</td></tr><tr><td>Lowest gear safety factor, contact</td><td>3.7</td></tr><tr><td>Lowest shaft fatigue safety factor</td><td>2.54</td></tr><tr><td>Required shaft safety factor</td><td>2.5</td></tr><tr><td>Shortest bearing life (L10)</td><td>140 million revs</td></tr><tr><td>Weight</td><td>135 lb</td></tr><tr><td>Volume</td><td>586 in³</td></tr></table></div>
+    <p style="margin-top:14px">The tightest spot was a keyway on the middle shaft, which carries two gears.</p></div>
+  </div>
+</article>
+
+<article id="mold">
+  <h2>Injection mold with side action</h2>
+  <p class="meta">Principles of Manufacturing, McGill. Fall 2025, team of four.</p>
+  <div class="shots three">
+    <figure><img class="crop" src="images/mold-halves.jpg" alt="White milled foam mold with a red printed bottle opener below"><figcaption>Milled foam halves, side action and PLA part</figcaption></figure>
+    <figure><img class="crop" src="images/mold-sideaction.jpg" alt="Turned aluminum pin with a wider collar"><figcaption>CNC-turned aluminum side action</figcaption></figure>
+    <figure><img class="crop" src="images/mold-toolpath.jpg" alt="Milling toolpath on a purple block"><figcaption>Mastercam milling toolpath</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>The brief</h3><p>Design and make a model injection mold for a keychain bottle opener, using three processes: milling, turning and 3D printing. The keychain hole runs sideways, so the mold needs a side action, a pin that slides in from the side.</p>
+    <h3>Designing for the machines</h3><ul><li><b>2.5D milling:</b> the mill could only cut straight down, so a round side hole wasn&#39;t possible. We used a square slot instead.</li><li><b>Tool size:</b> our first design had a sharp lip that the cutter couldn&#39;t reach. We redrew it with radii the tool could follow.</li><li><b>Turning:</b> we kept the pin within a 3:1 length-to-diameter ratio so it wouldn&#39;t vibrate, with a fillet between its two diameters.</li><li><b>Fit:</b> we left 0.02 in of clearance around the part, plus small air channels so air wouldn&#39;t be trapped.</li></ul>
+    <h3>Making it</h3><p>I prepared Mastercam toolpaths and the process plans: 13 milling operations with two end mills, facing with the larger one for speed and cutting the cavities with the smaller one for finish.</p></div>
+    <div class="result"><h3>Results</h3><p>A finished set: two CNC-milled foam halves, a CNC-turned aluminum side action and a 3D-printed part, with milling time cut to fit the project limit.</p><p>The turned pin came out dimensionally accurate, except for a small nub where it broke off the stock, which we sanded down. The foam faces were rough because the foam is soft and we cut it fast.</p><h3>What I&#39;d carry forward</h3><p>Choose the machining process before finishing the design. It would have saved us a redesign.</p></div>
+  </div>
+</article>
+
+<article id="combustion">
+  <h2>Gas turbine ignition and flames</h2>
+  <p class="meta">Combustion course projects, McGill. Fall 2026, Python and Cantera.</p>
+  <div class="shots two">
+    <figure><img class="plot" src="images/combustion-ignition.jpg" alt="Ignition delay falls below 20 milliseconds as butane is added, and stays flat with hydrogen"><figcaption>Ignition delay as hydrogen or butane is added, at 40 atm and 890 K</figcaption></figure>
+    <figure><img class="plot" src="images/borghi.jpg" alt="Borghi diagram with all operating points in the thin reaction zone"><figcaption>Where each fuel&#39;s flames sit on the Borghi diagram</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>Why is the turbine igniting too early?</h3><p>In this course case, a customer's gas turbine kept igniting fuel before it reached the combustor while they tried new fuel blends. I had to find out whether the fuel or the premixer was to blame.</p>
+    <p>I modelled how long each blend takes to ignite and compared it with the longest time fuel spends in the premixer, 20 ms. Plain natural gas was safe at 35.4 ms, and hydrogen barely changed that. Butane was the cause: above about 7.5%, its low-temperature chemistry makes the blend ignite too soon.</p>
+    <h3>What makes a flame fast, thin or fragile?</h3><p>I computed flame speed and thickness for methane and hydrogen, from room conditions up to 40 bar and 890 K. Hydrogen burned about ten times faster than methane. Heating the incoming gas sped flames up far more than pressure slowed them down.</p>
+    <p>I also found where the model stops making sense. At 1200 K and 44 bar the gas ignites on its own, so the flame speed the solver returns isn't real.</p>
+    <h3>Turbulence and flame regime</h3><p>For a six-person premixer design project, my part was the turbulence and Borghi diagram analysis for methane, propane and hydrogen at three loads. All 27 operating points fell in the thin reaction zone, where turbulence stirs the layer that preheats the fuel but doesn&#39;t break up the thin layer where it burns.</p></div>
+    <div class="result"><h3>Results</h3><div class="scroll"><table><tr><th>Fuel</th><th>Ignition delay</th><th>Verdict</th></tr><tr><td>Natural gas</td><td>35.4 ms</td><td>Safe</td></tr><tr><td>With hydrogen, up to 30%</td><td>About the same</td><td>Safe</td></tr><tr><td>With butane, above 7.5%</td><td>Under 20 ms</td><td>Ignites early</td></tr><tr><td>With 30% butane, worst-case gas</td><td>9.2 ms</td><td>Ignites early</td></tr></table></div>
+    <p style="margin-top:14px"><b>Recommendation:</b> keep butane under about 3%. The largest allowed cut in premixer time, 2.5 ms, wasn't enough on its own.</p>
+    <h3>Strain needed to blow the flame out</h3><div class="scroll"><table><tr><td>Lean methane</td><td>67 1/s</td></tr><tr><td>60% methane, 40% hydrogen</td><td>522 1/s</td></tr></table></div>
+    <p style="margin-top:14px">Both were compared at the same flame temperature. Hydrogen makes flames harder to blow out, but also more prone to flashback.</p></div>
+  </div>
+  <figure class="wide"><img src="images/combustion-flames.jpg" alt="Two plots of flame speed and peak temperature against strain rate for two fuels"><figcaption>Strained flames up to extinction: hydrogen blend against lean methane</figcaption></figure>
+</article>
+
+<article id="rag">
+  <h2>RAG model for engineering research papers</h2>
+  <p class="meta">Personal project, 2026. Python, Gemini, ChromaDB, FastAPI, Docker, Google Cloud Run. <a href="https://github.com/alistairnicol05/vortex-rag">See the code</a></p>
+  <ol class="steps"><li><b>18 papers</b>split into 827 passages</li><li><b>Index</b>each passage stored by meaning</li><li><b>Search</b>by meaning and by keyword</li><li><b>Top 5</b>passages go to the model</li><li><b>Answer</b>with page citations, or a refusal</li></ol>
+  <div class="body">
+    <div><h3>What it does</h3><p>RAG stands for retrieval-augmented generation. Instead of letting a language model answer from memory, the system first searches a set of documents, then makes the model answer using only what it found.</p>
+    <p>Mine covers 18 open-access papers on vortex whistles and flow sensing, the subject of my capstone. You ask a question in plain English and it answers with the paper and page for each claim. If the papers don't say, it tells you so instead of guessing.</p>
+    <h3>What I built</h3><ul><li>The full pipeline, from reading PDFs to cited answers.</li><li>Hybrid search. Searching by meaning handles paraphrases, and keyword search catches exact technical terms. Merging the two rankings gets the strengths of both.</li><li>An agent that decides for itself what to search for and how many times, built with Google&#39;s Agent Development Kit.</li><li>A private deployment on Google Cloud Run, with rate limiting and cost caps.</li></ul>
+    <h3>How I tested it</h3><p>I put together 32 questions with hand-written answers, including 6 that the papers can't answer. A second, stronger model graded the results. I graded 10 answers myself to check it, and we agreed on 9.</p>
+    <h3>What I learned</h3><p>Finding the right page every time didn't make the answers better. Once search worked, the weak point became the answer step, which often gave correct but incomplete answers. Tracing each failure also showed that finding the right page can hide a miss, because the passage with the key number may still be left out.</p></div>
+    <div class="result"><h3>Results</h3><div class="scroll"><table><tr><th></th><th>Meaning only</th><th>Hybrid</th></tr><tr><td>Right page in the top 5</td><td>88.5%</td><td>100%</td></tr><tr><td>Right page in the top 10</td><td>96%</td><td>100%</td></tr><tr><td>Answers fully correct</td><td>73%</td><td>62%</td></tr><tr><td>Answers faithful to sources</td><td>95%</td><td>88%</td></tr><tr><td>Unanswerable questions refused</td><td>6 of 6</td><td>6 of 6</td></tr><tr><td>Made-up citations</td><td>0</td><td>0</td></tr></table></div>
+    <p style="margin-top:14px">With 26 answerable questions, one question moves a score by about 4 points, so small gaps are noise.</p>
+    <h3>Speed and cost</h3><p>About 1.3 seconds and $0.0005 per question. Pasting all 18 papers into every question would use over 100 times as much input text.</p></div>
+  </div>
+</article>
+
+<article id="weather">
+  <h2>Montréal temperature forecast</h2>
+  <p class="meta">Numerical Methods, McGill. April 2026, Python, with a partner. <a href="https://github.com/alistairnicol05/weather-prediction-algorithm">See the code</a></p>
+  <div class="shots two">
+    <figure><img class="plot fc" src="images/forecast-error.jpg" alt="Line chart: the model has lower error than assuming no change at every horizon from 1 to 48 hours"><figcaption>Forecast error against assuming the temperature won&#39;t change</figcaption></figure>
+    <figure><img class="plot fc" src="images/forecast-days.jpg" alt="Observed and forecast temperature over 14 days, one hour and 24 hours ahead"><figcaption>Forecast against observed temperature over two weeks</figcaption></figure>
+  </div>
+  <div class="body">
+    <div><h3>What it does</h3><p>It predicts Montréal's temperature 1, 3, 6, 12, 24 and 48 hours ahead, using only past weather. There's a separate linear regression model for each horizon.</p>
+    <h3>How it works</h3><ul><li><b>Data:</b> a year of hourly weather from the Open-Meteo archive, including temperature, pressure, wind, humidity and precipitation.</li><li><b>Features:</b> recent values of each variable, chosen for each horizon. Short forecasts use the last few hours, and longer ones look back up to 48.</li><li><b>Cycles:</b> sine and cosine terms for the time of day and time of year, so the model knows that afternoons and summers are warmer.</li><li><b>Numerical stability:</b> we standardized every variable, because raw values on very different scales make the least-squares problem poorly conditioned.</li><li><b>Testing:</b> trained on the first 80% of the year, then tested on the last 20%, which it had never seen.</li></ul>
+    <h3>What I learned</h3><p>The model is best when recent weather still matters. By 24 hours it follows the daily rhythm but misses sudden swings, because past local weather can't show a front that hasn't arrived yet.</p></div>
+    <div class="result"><h3>Results</h3><p>Typical error (RMSE) in °C, over about 70 days from March to June 2025:</p><div class="scroll"><table><tr><th>Ahead</th><th>Model</th><th>No change</th></tr><tr><td>1 hour</td><td>0.67</td><td>1.01</td></tr><tr><td>3 hours</td><td>1.66</td><td>2.62</td></tr><tr><td>6 hours</td><td>2.57</td><td>4.50</td></tr><tr><td>12 hours</td><td>3.22</td><td>6.25</td></tr><tr><td>24 hours</td><td>3.29</td><td>4.59</td></tr><tr><td>48 hours</td><td>4.03</td><td>5.98</td></tr></table></div>
+    <p style="margin-top:14px">"No change" means assuming it stays the temperature it is now. Our model beat it at every horizon, and roughly halved the error at 12 hours.</p></div>
+  </div>
+</article>
+</div>
+
+<section class="more" id="more"><div class="wrap">
+  <h2>Lab work</h2>
+  <div class="mini">
+    <div><h3>Torsion, bending and buckling</h3><p class="meta">Solid mechanics, McGill. September to November 2023.</p>
+      <p>Designed and ran three experiments: torsional stress in shafts, bending and deflection in beams, and buckling in columns. Wrote up each one as a 30-page research paper.</p></div>
+    <div><h3>Sensors and measurement</h3><p class="meta">Statistics and Measurement Laboratory, McGill. September to November 2023.</p>
+      <p>Designed experiments with Wheatstone bridges and capacitive transducers. Used LabVIEW and MATLAB to collect data, and statistics to calibrate the sensors and measure their sensitivity and error.</p></div>
+  </div>
+</div></section>
+
+<section class="exp" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div style="margin-top:24px"><div class="job"><div class="when">September 2026 to now</div><div><h3>Drivetrain Team Member, McGill Formula Electric</h3><ul><li>Fitting cooling into a drivetrain with a motor and planetary gearbox in each wheel, to fix cooling issues from the previous car.</li><li>Modelling the packaging in CAD within the suspension and ride-height limits.</li><li>Contributing CAD design work on the two-stage compound planetary gearbox.</li></ul></div></div><div class="job"><div class="when">June to August 2026</div><div><h3>Mechanical Engineering Intern, Mediterranean Shipping Company (MSC), Geneva</h3><ul><li>Audited the Excel models used to size hoist and trolley motors for ship-to-shore cranes, covering duty cycles and wind loads, against European standards EN 13001 and EN 13135.</li><li>Found and fixed logic and formula errors that were inflating the motor sizes.</li><li>Wrote Python scripts that pulled technical datasheets into structured workbooks.</li><li>Built a data model that put inconsistent vendor quotes for crane equipment on the same basis, so bids could be compared.</li><li>Maintained an equipment procurement dataset across several countries, with quality checks and source tracking.</li></ul></div></div><div class="job"><div class="when">November 2025 to August 2026</div><div><h3>AI Refinement Analyst, AfterQuery, remote</h3><ul><li>Designed and validated complex, realistic tasks for training large language models on multi-step reasoning, data analysis and tool use.</li><li>Built verified datasets that measure accuracy, reasoning and failure cases.</li><li>Corrected faulty reasoning against authoritative sources, keeping accuracy above 95% across accepted tasks.</li></ul></div></div><div class="job"><div class="when">May to August 2025</div><div><h3>Biomechanical Engineering Intern, CLEAR, Chicago</h3><ul><li>Designed and integrated a circuit linking pressure-sensing insoles to a stimulation device, giving automatic feedback during gait experiments.</li><li>Designed and 3D-printed electrode-mounting fixtures.</li><li>Produced toleranced machining drawings for a custom torque-measurement arm.</li><li>Processed motion-capture and force-plate data in Qualisys. <a href="#gait">See the project</a></li></ul></div></div><div class="job"><div class="when">January to December 2025</div><div><h3>Aerodynamics Team Member, McGill Formula Electric</h3><ul><li>Checked stress and deformation of aerodynamic parts with finite element analysis in Siemens NX.</li><li>Developed aerodynamic packages for specific track conditions, improving handling and stability.</li><li>Worked with the vehicle dynamics and suspension teams so the aerodynamics suited the whole car.</li></ul></div></div></div>
+  <h2 style="margin-top:56px">Education and skills</h2>
+  <div style="margin-top:24px">
+  <div class="job"><div class="when">2023 to December 2027</div><div><h3>Bachelor of Engineering, Mechanical, McGill University</h3><p>GPA 3.55 out of 4.00. Coursework includes machine element design, manufacturing, solid and fluid mechanics, thermodynamics, combustion, electric machinery, electronics and numerical methods.</p></div></div>
+  <div class="job"><div class="when">Design and making</div><div><p>SolidWorks, Siemens NX, engineering drawings, GD&amp;T, Mastercam, CNC milling and turning, manual lathe and mill, 3D printing</p></div></div>
+  <div class="job"><div class="when">Analysis and test</div><div><p>FEA (Abaqus, Siemens NX), AGMA gear design, fatigue, Cantera, circuit design, sensors, Arduino, LabVIEW, Qualisys</p></div></div>
+  <div class="job"><div class="when">Software</div><div><p>Python (NumPy, SciPy, Pandas), MATLAB and Simulink, C/C++ for Arduino, Git, Docker, FastAPI, Google Cloud</p></div></div>
+  <div class="job"><div class="when">Languages</div><div><p>English and French, both fluent</p></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>I'm looking for a summer 2027 internship, available from May 1. I'm a U.S. citizen and don't need sponsorship.</p>
+  <div class="links"><a href="mailto:alistairnicol05@gmail.com">alistairnicol05@gmail.com</a><a href="https://linkedin.com/in/alistair-nicol-3927862b7">LinkedIn</a><a href="https://github.com/alistairnicol05">GitHub</a></div>
+</div></footer>
+</body>
+</html>
